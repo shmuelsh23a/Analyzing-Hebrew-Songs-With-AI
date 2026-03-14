@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hebrew Lyrics Analysis Dashboard</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; color: #343a40; margin: 40px; }
+  h1 { text-align: center; color: #212529; font-weight: 300; margin-bottom: 10px; }
+  .subtitle { text-align: center; color: #6c757d; margin-bottom: 40px; }
+  .grid-container { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px; max-width: 1400px; margin: 0 auto; }
+  .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.2s; }
+  .card:hover { transform: translateY(-5px); }
+  .card h2 { color: #495057; font-size: 1.25rem; margin-top: 0; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; }
+  .card img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px auto; }
+  .card p { color: #6c757d; font-size: 0.95rem; line-height: 1.5; }
+  .full-width { grid-column: 1 / -1; }
+  
+  /* Link back to the interactive topics */
+  .interactive-link { display: block; text-align: center; margin: 40px auto; padding: 15px 30px; background-color: #0d6efd; color: white; text-decoration: none; border-radius: 50px; width: fit-content; font-weight: bold; transition: background-color 0.2s; }
+  .interactive-link:hover { background-color: #0b5ed7; }
+</style>
+</head>
+<body>
+  <h1>NLP Analysis Dashboard</h1>
+  <p class="subtitle">Comprehensive overview of 53,000+ Hebrew Songs: Topics, Sentiment, Lexical Richness, and Entities.</p>
+  
+  <div class="grid-container">
+    <div class="card full-width">
+      <h2>Top 20 Semantic Topics (KeyBERT)</h2>
+      <img src="viz_topic_distribution.png" alt="Topic Distribution">
+      <p>The distribution of songs across the distinct semantic clusters formed by the DictaBERT embeddings.</p>
+    </div>
+    
+    <div class="card">
+      <h2>Sentiment Distribution</h2>
+      <img src="viz_sentiment_distribution.png" alt="Sentiment Distribution">
+      <p>Overall breakdown of song moods across the entire dataset. Assessed using the dictabert-sentiment model.</p>
+    </div>
+    
+    <div class="card">
+      <h2>Sentiment Breakdown by Topic</h2>
+      <img src="viz_sentiment_by_topic.png" alt="Sentiment by Topic">
+      <p>Displays which specific thematic clusters lean positive, negative, or neutral in tone.</p>
+    </div>
+    
+    <div class="card">
+      <h2>Most Mentioned Locations (NER)</h2>
+      <img src="viz_top_locations.png" alt="Top Locations">
+      <p>Geographical entities most frequently referenced in the lyrics, extracted via dictabert-ner.</p>
+    </div>
+    
+    <div class="card">
+      <h2>Lexical Richness (Vocabulary Complexity)</h2>
+      <img src="viz_lexical_richness.png" alt="Lexical Richness">
+      <p>Distribution of the Type-Token Ratio (TTR). A higher score indicates a wider variety of unique vocabulary used relative to the total word count.</p>
+    </div>
+  </div>
+
+  <a href="topics_visualization_kmeans.html" class="interactive-link">Launch Interactive 2D Topic Explorer (HTML)</a>
+
+</body>
+</html>

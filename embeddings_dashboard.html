@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Embedding Analysis Dashboard</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; color: #343a40; margin: 40px; }
+  h1 { text-align: center; color: #212529; font-weight: 300; margin-bottom: 10px; }
+  .subtitle { text-align: center; color: #6c757d; margin-bottom: 40px; }
+  .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+  img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 20px auto; border: 1px solid #dee2e6; }
+  h2 { color: #495057; font-size: 1.5rem; margin-top: 20px; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; }
+  .explanation { color: #495057; font-size: 1rem; line-height: 1.6; padding: 10px 20px; background-color: #e9ecef; border-left: 4px solid #198754; border-radius: 0 4px 4px 0; margin-bottom: 30px; }
+</style>
+</head>
+<body>
+  <h1>DictaBERT Embeddings Dashboard</h1>
+  <p class="subtitle">Zero-Shot Mathematical Topic Assignments representing 53580 songs.</p>
+  
+  <div class="container">
+    <h2>Embedding-Only Topic Distribution</h2>
+    <div class="explanation">
+        <p>This graph isolates the results from the pure mathematically-driven DictaBERT Embeddings model. It shows how the equations independently distributed the song corpus across the 20 target categories, without any LLM influence.</p>
+    </div>
+    <img src="viz_embedding_only_topic.png" alt="Embedding Topic Distribution">
+  </div>
+</body>
+</html>

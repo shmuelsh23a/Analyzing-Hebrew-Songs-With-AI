@@ -1,0 +1,27 @@
+# Ignore raw data and intermediate lyric files (IP/Copyright)
+raw_lyrics.csv
+clean_lyrics.csv
+lyrics_analyzed_full.csv
+lyrics_for_embedding.csv
+test_lyrics.csv
+
+# Ignore large model files and checkpoints
+embeddings.npy
+embedding_ids.csv
+checkpoint_*.csv
+llm_analysis_results_backup.csv
+embedding_parts/
+
+# Python caches and local files
+__pycache__/
+*.pyc
+.env
+crawler_checkpoint.json
+completed_artists.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
