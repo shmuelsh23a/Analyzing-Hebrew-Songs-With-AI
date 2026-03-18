@@ -9,8 +9,8 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 # Setup Google AI Studio
-API_KEY = "AIzaSyCfjAWuVNPagpskx2afQnPtZKNMvub6p6A"
-project_name = "projects/1060350150570"  # FYI
+API_KEY = "YOUR_API_KEY_HERE"
+project_name = "projects/YOUR_PROJECT_ID_HERE"  # FYI
 genai.configure(api_key=API_KEY)
 
 # Use gemini-2.5-flash-lite-preview for the fast and lightweight preview model
